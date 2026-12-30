@@ -1,0 +1,834 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Обновления — Alterfo</title>
+  <link rel="alternate" type="text/html" href="https://alterfo.ru/updates"/>
+  <link rel="self" type="application/atom+xml" href="https://alterfo.ru/updates.xml"/>
+  <id>https://alterfo.ru/updates.xml</id>
+  <updated>2026-12-30T00:00:00Z</updated>
+  <entry>
+    <title>growth: add updates feed, analytics and audit funnel</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/621e14d3a5aba38728ecaff4f0befffa7802ca96"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/621e14d3a5aba38728ecaff4f0befffa7802ca96</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>growth: add updates feed, analytics and audit funnel</summary>
+  </entry>
+  <entry>
+    <title>content: link FinContext live site and demo from CV</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/b2b38073c60e8dec7fcd0feb260a197e621eaf2d"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/b2b38073c60e8dec7fcd0feb260a197e621eaf2d</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>content: link FinContext live site and demo from CV</summary>
+  </entry>
+  <entry>
+    <title>docs: record noreferrer attribution rule</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/ed5b2622104a063802afe52f8d91536039006750"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/ed5b2622104a063802afe52f8d91536039006750</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>docs: record noreferrer attribution rule</summary>
+  </entry>
+  <entry>
+    <title>content: attribute owner-site FinContext clicks</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/1c2f4220d3dbeda989acaf27dbd69a98e27dd001"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/1c2f4220d3dbeda989acaf27dbd69a98e27dd001</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>content: attribute owner-site FinContext clicks</summary>
+  </entry>
+  <entry>
+    <title>seo: serve IndexNow verification key</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/55f10d567941a234c860e67e40555f6ec0509c18"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/55f10d567941a234c860e67e40555f6ec0509c18</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>seo: serve IndexNow verification key</summary>
+  </entry>
+  <entry>
+    <title>content: put FinContext live link above the fold</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/0dc9a237a8f8e14a468dcff8b7cf6fd26e730f65"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/0dc9a237a8f8e14a468dcff8b7cf6fd26e730f65</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>content: put FinContext live link above the fold</summary>
+  </entry>
+  <entry>
+    <title>content: link FinContext case to product site</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/9cec93543fedee6dfe9a7e2aa95013132bece3ff"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/9cec93543fedee6dfe9a7e2aa95013132bece3ff</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>content: link FinContext case to product site</summary>
+  </entry>
+  <entry>
+    <title>pro: add radar block to home</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/0b79c1d19e44c81b91f238a81159c52b08e111d9"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/0b79c1d19e44c81b91f238a81159c52b08e111d9</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>pro: add radar block to home</summary>
+  </entry>
+  <entry>
+    <title>ar: экран «нужен WebGPU» вместо мёртвого канваса</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/67f17ccefdf3a7bf2ac92de822289e455ecc7997"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/67f17ccefdf3a7bf2ac92de822289e455ecc7997</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>ar: экран «нужен WebGPU» вместо мёртвого канваса</summary>
+  </entry>
+  <entry>
+    <title>ar: режим «Космос», микрофон, один сигнал камеры, иконки</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/a013e24fc4c7265d5387c4a8169859c675294583"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/a013e24fc4c7265d5387c4a8169859c675294583</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>ar: режим «Космос», микрофон, один сигнал камеры, иконки</summary>
+  </entry>
+  <entry>
+    <title>chore(game): bump the submodule to the alterfo.ru origin fix</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/63b5dffb09f4a2719238e5ef7f8622dd04ce20d4"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/63b5dffb09f4a2719238e5ef7f8622dd04ce20d4</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>chore(game): bump the submodule to the alterfo.ru origin fix</summary>
+  </entry>
+  <entry>
+    <title>ar: починить падение tick — cameraMotion больше не импортируется</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/3dd89adc04378367e2dfc8280c0d580e17534b4c"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/3dd89adc04378367e2dfc8280c0d580e17534b4c</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>ar: починить падение tick — cameraMotion больше не импортируется</summary>
+  </entry>
+  <entry>
+    <title>ar: нормировка сигналов камеры под реальные величины</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/a62109849ead2917bcc94554c69183ccc9725db0"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/a62109849ead2917bcc94554c69183ccc9725db0</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>ar: нормировка сигналов камеры под реальные величины</summary>
+  </entry>
+  <entry>
+    <title>ar: демо-треки Alterfo, камера-реакция по движению и приближению</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/fd2a20efe5a2e7a9d03b088d29226834725d5919"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/fd2a20efe5a2e7a9d03b088d29226834725d5919</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>ar: демо-треки Alterfo, камера-реакция по движению и приближению</summary>
+  </entry>
+  <entry>
+    <title>feat(ar): camera-reactive shapes, split kaleidoscope, drop three modes</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/9c1bcd0b3295d20f0b53881ad419b72744868a10"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/9c1bcd0b3295d20f0b53881ad419b72744868a10</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>feat(ar): camera-reactive shapes, split kaleidoscope, drop three modes</summary>
+  </entry>
+  <entry>
+    <title>feat(pro): add the notes index and move the workplace essays to the professional site</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/9ea69e7531b44ff494ae2cbb498d8a987cd03539"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/9ea69e7531b44ff494ae2cbb498d8a987cd03539</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>feat(pro): add the notes index and move the workplace essays to the professional site</summary>
+  </entry>
+  <entry>
+    <title>fix(layout): size the header band to the banner title, cap it at four lines</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/7ef179daa1e6f20209814f099aa812066f29fde9"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/7ef179daa1e6f20209814f099aa812066f29fde9</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>fix(layout): size the header band to the banner title, cap it at four lines</summary>
+  </entry>
+  <entry>
+    <title>feat(creative): cross-link to the professional site from the footer</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/cd2ee4b8ba2723eac5c9061c0537ec974fa5c2d8"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/cd2ee4b8ba2723eac5c9061c0537ec974fa5c2d8</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>feat(creative): cross-link to the professional site from the footer</summary>
+  </entry>
+  <entry>
+    <title>test(smoke): skip the game route when its build is domain-locked</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/c2284d460e43003002bab6eb187131a2a0ed08d6"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/c2284d460e43003002bab6eb187131a2a0ed08d6</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>test(smoke): skip the game route when its build is domain-locked</summary>
+  </entry>
+  <entry>
+    <title>style(creative): remove the growth timer, the code column and the IT bio</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/3c68cf2d8ca5951e9f0ffbc9a7ca78ef18aa89e7"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/3c68cf2d8ca5951e9f0ffbc9a7ca78ef18aa89e7</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>style(creative): remove the growth timer, the code column and the IT bio</summary>
+  </entry>
+  <entry>
+    <title>style(creative): the home hero says Alterfo</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/c794dbfe209ad3c0a05aabde9b9358b90d2f2b53"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/c794dbfe209ad3c0a05aabde9b9358b90d2f2b53</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>style(creative): the home hero says Alterfo</summary>
+  </entry>
+  <entry>
+    <title>content: move the local-first tools essay to the professional site</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/dc460acb4462310b47345a1c668c68c91e03d5b3"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/dc460acb4462310b47345a1c668c68c91e03d5b3</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>content: move the local-first tools essay to the professional site</summary>
+  </entry>
+  <entry>
+    <title>fix(music): link Deep Field to its Yandex Music album</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/122511f545afa3af5703915c4c742090822aef10"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/122511f545afa3af5703915c4c742090822aef10</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>fix(music): link Deep Field to its Yandex Music album</summary>
+  </entry>
+  <entry>
+    <title>test(smoke): tolerate post-hydration navigation, skip the dormant game route</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/7db883dca78d3d5b6d581f6ec5d25eca721f4b27"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/7db883dca78d3d5b6d581f6ec5d25eca721f4b27</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>test(smoke): tolerate post-hydration navigation, skip the dormant game route</summary>
+  </entry>
+  <entry>
+    <title>feat(pro): point the footer at the creative site</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/79167ebe3c70db7f2fd5a617b62d0f1570687983"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/79167ebe3c70db7f2fd5a617b62d0f1570687983</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>feat(pro): point the footer at the creative site</summary>
+  </entry>
+  <entry>
+    <title>style(creative): drop the code-style markers and loosen the typography</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/269914261d8e25d3862a8e42ba989fe1a8f0db45"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/269914261d8e25d3862a8e42ba989fe1a8f0db45</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>style(creative): drop the code-style markers and loosen the typography</summary>
+  </entry>
+  <entry>
+    <title>feat(music): add the Deep Field album</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/95567d9e8cf87ad33e06dae55a29e7b848d7c696"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/95567d9e8cf87ad33e06dae55a29e7b848d7c696</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>feat(music): add the Deep Field album</summary>
+  </entry>
+  <entry>
+    <title>docs(pro): rewrite CV as a public brief without employers and dates</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/cb6e56d72cd627e363bffc4cf1c152d3e6c42ba3"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/cb6e56d72cd627e363bffc4cf1c152d3e6c42ba3</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>docs(pro): rewrite CV as a public brief without employers and dates</summary>
+  </entry>
+  <entry>
+    <title>feat(pro): live home page with GPU field, shader lab, neural net and team model</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/18b5ee12a9eef18d88842d68edd905fe8351eb02"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/18b5ee12a9eef18d88842d68edd905fe8351eb02</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>feat(pro): live home page with GPU field, shader lab, neural net and team model</summary>
+  </entry>
+  <entry>
+    <title>feat(creative): show only creative spheres on the home wheel</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/8fa2fe3d622e143a722b74748d5a98720e9d9c3c"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/8fa2fe3d622e143a722b74748d5a98720e9d9c3c</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>feat(creative): show only creative spheres on the home wheel</summary>
+  </entry>
+  <entry>
+    <title>fix(audit): drop the Google Fonts dependency and point the form at the API</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/1bf1cd6030893a77f31444b56a62f219deb0a3ee"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/1bf1cd6030893a77f31444b56a62f219deb0a3ee</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>fix(audit): drop the Google Fonts dependency and point the form at the API</summary>
+  </entry>
+  <entry>
+    <title>feat(creative): project pages and an about page</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/44ab5acedae9b573dc1d501b0232a3229bc0069a"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/44ab5acedae9b573dc1d501b0232a3229bc0069a</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <summary>feat(creative): project pages and an about page</summary>
+  </entry>
+  <entry>
+    <title>feat(pro): six case studies under /work</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/698296da361db4f42a11212969f9fd7cc3db2a02"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/698296da361db4f42a11212969f9fd7cc3db2a02</id>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>feat(pro): six case studies under /work</summary>
+  </entry>
+  <entry>
+    <title>feat(pro): professional home, CV, contacts and the audit page</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/f4261634d5c4c17ca5d5564d2c390faec5be3008"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/f4261634d5c4c17ca5d5564d2c390faec5be3008</id>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>feat(pro): professional home, CV, contacts and the audit page</summary>
+  </entry>
+  <entry>
+    <title>feat(ar): add Вихрь hex-tunnel particle mode</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/f5c42cc9310f30aa911c9db5eabb2439a6755329"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/f5c42cc9310f30aa911c9db5eabb2439a6755329</id>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>feat(ar): add Вихрь hex-tunnel particle mode</summary>
+  </entry>
+  <entry>
+    <title>ci: authenticate the creative deploy with the account token</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/7f5a30a63bc188dfe661974a1d543c30f9f558f3"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/7f5a30a63bc188dfe661974a1d543c30f9f558f3</id>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <summary>ci: authenticate the creative deploy with the account token</summary>
+  </entry>
+  <entry>
+    <title>feat: split the site into creative and professional builds</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/2208e0613d365c0d6cf509155d7f31c18528cdc6"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/2208e0613d365c0d6cf509155d7f31c18528cdc6</id>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <summary>feat: split the site into creative and professional builds</summary>
+  </entry>
+  <entry>
+    <title>ci: pin the Playwright smoke job to ubuntu-24.04</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/9df76e0cdb1eed6f044be21930a4a92125a4075d"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/9df76e0cdb1eed6f044be21930a4a92125a4075d</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>ci: pin the Playwright smoke job to ubuntu-24.04</summary>
+  </entry>
+  <entry>
+    <title>fix: restore /vacuum-rogues/ after a stale game pin silently wiped it</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/d02ef81c40367063da5d36329495dd89d436cd6c"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/d02ef81c40367063da5d36329495dd89d436cd6c</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>fix: restore /vacuum-rogues/ after a stale game pin silently wiped it</summary>
+  </entry>
+  <entry>
+    <title>ci: never let the private game submodule fail the site deploy</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/a84544c050e4494bb7a329e4e1d7bb2f365d0d05"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/a84544c050e4494bb7a329e4e1d7bb2f365d0d05</id>
+    <updated>2026-11-04T00:00:00Z</updated>
+    <summary>ci: never let the private game submodule fail the site deploy</summary>
+  </entry>
+  <entry>
+    <title>feat: restore the dark «Spiral» theme site-wide</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/2172e06359d4ad479d4fb0656a240fba3cbdc153"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/2172e06359d4ad479d4fb0656a240fba3cbdc153</id>
+    <updated>2026-11-04T00:00:00Z</updated>
+    <summary>feat: restore the dark «Spiral» theme site-wide</summary>
+  </entry>
+  <entry>
+    <title>chore: clear 4 undici advisories (TLS validation bypass, TLS/WS DoS)</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/a525103af1a284011b2c9fb63b32c713818082ea"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/a525103af1a284011b2c9fb63b32c713818082ea</id>
+    <updated>2026-11-03T00:00:00Z</updated>
+    <summary>chore: clear 4 undici advisories (TLS validation bypass, TLS/WS DoS)</summary>
+  </entry>
+  <entry>
+    <title>feat: bring the dark «Spiral» ground back on the home page</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/6b6fb92b1abf9916651aef76bac96e7a476a8b06"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/6b6fb92b1abf9916651aef76bac96e7a476a8b06</id>
+    <updated>2026-11-03T00:00:00Z</updated>
+    <summary>feat: bring the dark «Spiral» ground back on the home page</summary>
+  </entry>
+  <entry>
+    <title>Bump vacuum-rogues submodule: CLAUDE.md -&gt; AGENTS.md</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/bfd4a8f35deb91f69aa586261f0c1e31511286c6"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/bfd4a8f35deb91f69aa586261f0c1e31511286c6</id>
+    <updated>2026-10-31T00:00:00Z</updated>
+    <summary>Bump vacuum-rogues submodule: CLAUDE.md -&gt; AGENTS.md</summary>
+  </entry>
+  <entry>
+    <title>Retire Claude Code: CLAUDE.md -&gt; AGENTS.md, gitnexus skills to .opencode/, revmux profiles on codex</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/7a7d03a7b917319ae277c8cd3968a2b615dd52dd"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/7a7d03a7b917319ae277c8cd3968a2b615dd52dd</id>
+    <updated>2026-10-31T00:00:00Z</updated>
+    <summary>Retire Claude Code: CLAUDE.md -&gt; AGENTS.md, gitnexus skills to .opencode/, revmux profiles on codex</summary>
+  </entry>
+  <entry>
+    <title>fix: redirect legacy stack-1/2/3 permalinks and lowercase SDLC post-path stub</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/bf43c3a43e74eda6f5a10ca2edda21c70d62570f"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/bf43c3a43e74eda6f5a10ca2edda21c70d62570f</id>
+    <updated>2026-10-13T00:00:00Z</updated>
+    <summary>fix: redirect legacy stack-1/2/3 permalinks and lowercase SDLC post-path stub</summary>
+  </entry>
+  <entry>
+    <title>chore: clear 2 high-severity npm advisories (vue XSS, source-map-js DoS)</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/1a16a14f1e47f87aba40409afe00c717b4d5cd6f"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/1a16a14f1e47f87aba40409afe00c717b4d5cd6f</id>
+    <updated>2026-10-07T00:00:00Z</updated>
+    <summary>chore: clear 2 high-severity npm advisories (vue XSS, source-map-js DoS)</summary>
+  </entry>
+  <entry>
+    <title>fix: piano notation rendering white on the light theme</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/0d61f30efdeb255dab44f62b54a20c569ee23359"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/0d61f30efdeb255dab44f62b54a20c569ee23359</id>
+    <updated>2026-10-07T00:00:00Z</updated>
+    <summary>fix: piano notation rendering white on the light theme</summary>
+  </entry>
+  <entry>
+    <title>fix: raise button contrast across apps (dark text on filled accent bg)</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/d67208e71a8c77b321aec3dc3ad8762355d0806a"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/d67208e71a8c77b321aec3dc3ad8762355d0806a</id>
+    <updated>2026-10-07T00:00:00Z</updated>
+    <summary>fix: raise button contrast across apps (dark text on filled accent bg)</summary>
+  </entry>
+  <entry>
+    <title>chore: fix js-yaml high-severity DoS advisory (GHSA-2883-xcg3-v3hh)</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/84017a379ebb297b416072c0af4685e1820b0a1e"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/84017a379ebb297b416072c0af4685e1820b0a1e</id>
+    <updated>2026-09-25T00:00:00Z</updated>
+    <summary>chore: fix js-yaml high-severity DoS advisory (GHSA-2883-xcg3-v3hh)</summary>
+  </entry>
+  <entry>
+    <title>feat: redesign design system to light «Paper &amp; Ink», fix particle/contrast bugs</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/7aa7bcbace8ed7302d483b8b7e00692cb78fdd82"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/7aa7bcbace8ed7302d483b8b7e00692cb78fdd82</id>
+    <updated>2026-09-25T00:00:00Z</updated>
+    <summary>feat: redesign design system to light «Paper &amp; Ink», fix particle/contrast bugs</summary>
+  </entry>
+  <entry>
+    <title>feat: update home page stack to reflect Python/Go/AI and architecture experience</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/7416f3e67b277cf09a51624910bce73e3e4d83ad"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/7416f3e67b277cf09a51624910bce73e3e4d83ad</id>
+    <updated>2026-09-17T00:00:00Z</updated>
+    <summary>feat: update home page stack to reflect Python/Go/AI and architecture experience</summary>
+  </entry>
+  <entry>
+    <title>feat: add hint explanations, Queens marks, Zip retract, Solitaire auto-complete</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/f54945f3356c7daf2c6490d4577bc726a6b74348"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/f54945f3356c7daf2c6490d4577bc726a6b74348</id>
+    <updated>2026-09-16T00:00:00Z</updated>
+    <summary>feat: add hint explanations, Queens marks, Zip retract, Solitaire auto-complete</summary>
+  </entry>
+  <entry>
+    <title>chore: add Google Search Console site-verification meta tag</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/b3e60ea1adee7a5fb8b8e3ff3107d63045f9830d"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/b3e60ea1adee7a5fb8b8e3ff3107d63045f9830d</id>
+    <updated>2026-09-16T00:00:00Z</updated>
+    <summary>chore: add Google Search Console site-verification meta tag</summary>
+  </entry>
+  <entry>
+    <title>feat: book manual balance edits as an audit-trail adjustment transaction</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/4eb3abeecdc4c17e1f8dd6c71888426dfb7122a7"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/4eb3abeecdc4c17e1f8dd6c71888426dfb7122a7</id>
+    <updated>2026-09-16T00:00:00Z</updated>
+    <summary>feat: book manual balance edits as an audit-trail adjustment transaction</summary>
+  </entry>
+  <entry>
+    <title>feat: add dyad/triad chord drills to Piano trainer, improve piano SEO</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/213671bc6da80b9e7670f8dc26c350bee978455a"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/213671bc6da80b9e7670f8dc26c350bee978455a</id>
+    <updated>2026-09-16T00:00:00Z</updated>
+    <summary>feat: add dyad/triad chord drills to Piano trainer, improve piano SEO</summary>
+  </entry>
+  <entry>
+    <title>docs: document Finance recommendations and deposit top-up</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/7b84578db9c546fef4e220f920d5bf81f79b2546"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/7b84578db9c546fef4e220f920d5bf81f79b2546</id>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>docs: document Finance recommendations and deposit top-up</summary>
+  </entry>
+  <entry>
+    <title>feat: add investment recommendations dashboard section</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/b9cabf611d546a0f53c78d0dbfd0887356a0eab1"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/b9cabf611d546a0f53c78d0dbfd0887356a0eab1</id>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>feat: add investment recommendations dashboard section</summary>
+  </entry>
+  <entry>
+    <title>feat: add Finance investment recommendations module</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/a77d121bd12344c215d4a6ff8c527b22ab604fd4"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/a77d121bd12344c215d4a6ff8c527b22ab604fd4</id>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>feat: add Finance investment recommendations module</summary>
+  </entry>
+  <entry>
+    <title>feat: add dashboard month picker for report period</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/ef1c5c7544744a37ac24c3a3920542244525ed63"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/ef1c5c7544744a37ac24c3a3920542244525ed63</id>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>feat: add dashboard month picker for report period</summary>
+  </entry>
+  <entry>
+    <title>feat: add last-entered-expense dashboard card</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/2937415f6f3f403b907f1aa3182d3d1b779e3372"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/2937415f6f3f403b907f1aa3182d3d1b779e3372</id>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>feat: add last-entered-expense dashboard card</summary>
+  </entry>
+  <entry>
+    <title>feat: add deposit top-up contribution flow</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/3e9817e27705715d3c51c9d3ff23d902656f48e5"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/3e9817e27705715d3c51c9d3ff23d902656f48e5</id>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>feat: add deposit top-up contribution flow</summary>
+  </entry>
+  <entry>
+    <title>fix: book only realized stock-sale gain in sellHolding</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/1033a012a999c99776928843b94a21f37de64a0b"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/1033a012a999c99776928843b94a21f37de64a0b</id>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>fix: book only realized stock-sale gain in sellHolding</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/19643ceb9fc7f1aae39d7380218085cc4a1b7b06"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/19643ceb9fc7f1aae39d7380218085cc4a1b7b06</id>
+    <updated>2026-09-03T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/be1a35271fee570860d60f957f67eb757be38479"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/be1a35271fee570860d60f957f67eb757be38479</id>
+    <updated>2026-09-03T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/63e6efe4df263db4d3818802f5697aa5bddaf00c"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/63e6efe4df263db4d3818802f5697aa5bddaf00c</id>
+    <updated>2026-09-03T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/edcb34e5f23567940015cd87903e6bf31b1bede3"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/edcb34e5f23567940015cd87903e6bf31b1bede3</id>
+    <updated>2026-09-03T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/d6c5505b8f7ff14ce8b0d83c13a3d64078ed104c"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/d6c5505b8f7ff14ce8b0d83c13a3d64078ed104c</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/189a3ad0cd32bd16077f53e7b09c7d4252dff577"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/189a3ad0cd32bd16077f53e7b09c7d4252dff577</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>docs: add casual-games module docs and sync 10th sphere references</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/b022eb281ff6fbc14900f097c3838f3bb58d30f9"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/b022eb281ff6fbc14900f097c3838f3bb58d30f9</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>docs: add casual-games module docs and sync 10th sphere references</summary>
+  </entry>
+  <entry>
+    <title>feat: add casual-games persistence</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/cfcb9d7670ce8204af3ef62b761f80d5db34b69d"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/cfcb9d7670ce8204af3ef62b761f80d5db34b69d</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add casual-games persistence</summary>
+  </entry>
+  <entry>
+    <title>feat: add Klondike solitaire board to casual games</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/a312954e46ecaf22d1c5d9d30e517addacbb028f"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/a312954e46ecaf22d1c5d9d30e517addacbb028f</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add Klondike solitaire board to casual games</summary>
+  </entry>
+  <entry>
+    <title>feat: add Klondike solitaire engine</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/82179abb1d3744120b86f001d86cbd042be9491f"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/82179abb1d3744120b86f001d86cbd042be9491f</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add Klondike solitaire engine</summary>
+  </entry>
+  <entry>
+    <title>feat: add Zip board to casual games</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/0542ea41da3289246006edd6acae5799c3f79d7e"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/0542ea41da3289246006edd6acae5799c3f79d7e</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add Zip board to casual games</summary>
+  </entry>
+  <entry>
+    <title>feat: add Tango board and wire it into CasualGames</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/f31bf9ae3234cf641ad5796bf8fb5ad7e7dcbff3"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/f31bf9ae3234cf641ad5796bf8fb5ad7e7dcbff3</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add Tango board and wire it into CasualGames</summary>
+  </entry>
+  <entry>
+    <title>feat: add Zip puzzle engine</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/adeb56e75a4838f922a19755689e3fd7a3e19391"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/adeb56e75a4838f922a19755689e3fd7a3e19391</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add Zip puzzle engine</summary>
+  </entry>
+  <entry>
+    <title>feat: add Tango puzzle engine and tests</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/f081ec39bcc4302fd212c2eddaeea117951454bf"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/f081ec39bcc4302fd212c2eddaeea117951454bf</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add Tango puzzle engine and tests</summary>
+  </entry>
+  <entry>
+    <title>feat: add Queens board and wire it into casual games shell</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/200e2e57c9c0caac628ff80d0c579cdda4911948"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/200e2e57c9c0caac628ff80d0c579cdda4911948</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add Queens board and wire it into casual games shell</summary>
+  </entry>
+  <entry>
+    <title>feat: add Queens puzzle engine and scoring helpers</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/f84bdbada3760de3b47acfd8698f001cfe464265"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/f84bdbada3760de3b47acfd8698f001cfe464265</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add Queens puzzle engine and scoring helpers</summary>
+  </entry>
+  <entry>
+    <title>feat: add 10th puzzles life-wheel sphere</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/50533bd3e174dae68f38034b6ff8dd7cb5a3bd21"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/50533bd3e174dae68f38034b6ff8dd7cb5a3bd21</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add 10th puzzles life-wheel sphere</summary>
+  </entry>
+  <entry>
+    <title>feat: add seeded rng utilities</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/5d85701e530d3c5cfb86289450938339823c94b1"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/5d85701e530d3c5cfb86289450938339823c94b1</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add seeded rng utilities</summary>
+  </entry>
+  <entry>
+    <title>feat: add casual games app shell and route</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/5d578bb1569a0fd3ce4209afa936d2ea4795b88b"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/5d578bb1569a0fd3ce4209afa936d2ea4795b88b</id>
+    <updated>2026-09-02T00:00:00Z</updated>
+    <summary>feat: add casual games app shell and route</summary>
+  </entry>
+  <entry>
+    <title>fix(main): texts and comments</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/62d94adc533855638fe8a994abcef52b1a98e4f1"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/62d94adc533855638fe8a994abcef52b1a98e4f1</id>
+    <updated>2026-08-22T00:00:00Z</updated>
+    <summary>fix(main): texts and comments</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): add per-account transaction statement view</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/d6278285908ab9508c0c5d2345335d03d7569cc8"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/d6278285908ab9508c0c5d2345335d03d7569cc8</id>
+    <updated>2026-08-20T00:00:00Z</updated>
+    <summary>feat(finance): add per-account transaction statement view</summary>
+  </entry>
+  <entry>
+    <title>chore(deps): npm audit fix — clear js-yaml/postcss/tar/undici/nanoid advisories</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/92b0fe3d8049f804203eca5b26539521475317a6"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/92b0fe3d8049f804203eca5b26539521475317a6</id>
+    <updated>2026-08-20T00:00:00Z</updated>
+    <summary>chore(deps): npm audit fix — clear js-yaml/postcss/tar/undici/nanoid advisories</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): add account transfers, deposit/holding funding, bond prices</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/85fa3f95e7740210f8fc236ee463992e5ac8ef9c"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/85fa3f95e7740210f8fc236ee463992e5ac8ef9c</id>
+    <updated>2026-08-20T00:00:00Z</updated>
+    <summary>feat(finance): add account transfers, deposit/holding funding, bond prices</summary>
+  </entry>
+  <entry>
+    <title>fix(finance): render dashboard income/expense stats via compiled SFCs</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/2ebe8a72fe22c84a4ffce1b2fee80218c464795f"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/2ebe8a72fe22c84a4ffce1b2fee80218c464795f</id>
+    <updated>2026-08-19T00:00:00Z</updated>
+    <summary>fix(finance): render dashboard income/expense stats via compiled SFCs</summary>
+  </entry>
+  <entry>
+    <title>fix(finance): round derived balance to kopecks before display</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/beb7617d8ee06b45585f1660351c43011742a2cf"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/beb7617d8ee06b45585f1660351c43011742a2cf</id>
+    <updated>2026-08-16T00:00:00Z</updated>
+    <summary>fix(finance): round derived balance to kopecks before display</summary>
+  </entry>
+  <entry>
+    <title>fix(finance): derive account balance from ledger instead of storing it</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/a5ed1e324c80638fc145762b3ed1d5440c422814"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/a5ed1e324c80638fc145762b3ed1d5440c422814</id>
+    <updated>2026-08-16T00:00:00Z</updated>
+    <summary>fix(finance): derive account balance from ledger instead of storing it</summary>
+  </entry>
+  <entry>
+    <title>fix(finance): include deposits in net-worth calc, exclude closed ones</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/242e956c4338cc1904684ccc8e11ecc42e717117"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/242e956c4338cc1904684ccc8e11ecc42e717117</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>fix(finance): include deposits in net-worth calc, exclude closed ones</summary>
+  </entry>
+  <entry>
+    <title>docs: update Finance module documentation with v2 schema and complete task 10</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/3eff221dc73cbb4d6b6983d75af9116302600b08"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/3eff221dc73cbb4d6b6983d75af9116302600b08</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>docs: update Finance module documentation with v2 schema and complete task 10</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): dashboard UI with period selector and income/expense charts</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/df0cecbacd21e5fb6a82bbaaeb47707ea20636a2"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/df0cecbacd21e5fb6a82bbaaeb47707ea20636a2</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>feat(finance): dashboard UI with period selector and income/expense charts</summary>
+  </entry>
+  <entry>
+    <title>feat: implement holding sell flow with purchase commission</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/ca1e1333fcd0cf345d9eca619fa5cc34f0a3769c"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/ca1e1333fcd0cf345d9eca619fa5cc34f0a3769c</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>feat: implement holding sell flow with purchase commission</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): implement deposit management UI in accounts view</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/c0e36019e81e413e927937b53f578567c4373287"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/c0e36019e81e413e927937b53f578567c4373287</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>feat(finance): implement deposit management UI in accounts view</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): implement quick-add UI with direction toggle and account selector</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/a80d1de3f75fa12e6fc30f10ef5fb0abc83733f2"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/a80d1de3f75fa12e6fc30f10ef5fb0abc83733f2</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>feat(finance): implement quick-add UI with direction toggle and account selector</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): add analytics helpers for income/expense/net/trend by category and period</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/82e3a1283c17eefdec6235cab8c8eeec234fc90f"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/82e3a1283c17eefdec6235cab8c8eeec234fc90f</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>feat(finance): add analytics helpers for income/expense/net/trend by category and period</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): implement holding sell flow with purchase commission</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/900f43e9670509e096c8b045fe4a0106d6118541"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/900f43e9670509e096c8b045fe4a0106d6118541</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>feat(finance): implement holding sell flow with purchase commission</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): implement Deposit entity with CRUD, interest accrual, and closeDeposit</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/e610f20700bc8f4641162ab95970cec66c2d92b1"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/e610f20700bc8f4641162ab95970cec66c2d92b1</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>feat(finance): implement Deposit entity with CRUD, interest accrual, and closeDeposit</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): add upsertSettings for persisted default account</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/1101f8c5076bafdca39d75706af289e8e4907597"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/1101f8c5076bafdca39d75706af289e8e4907597</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>feat(finance): add upsertSettings for persisted default account</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): implement vault schema v2 with transaction entity and v1 migration</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/48884de72b2dd0e3733021d05fca8bbacf7ebae9"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/48884de72b2dd0e3733021d05fca8bbacf7ebae9</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <summary>feat(finance): implement vault schema v2 with transaction entity and v1 migration</summary>
+  </entry>
+  <entry>
+    <title>docs(finance): add Finance module CLAUDE.md and register app in root docs</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/26b795f94d0aaf45cf890b74dd68ead6344a648d"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/26b795f94d0aaf45cf890b74dd68ead6344a648d</id>
+    <updated>2026-08-14T00:00:00Z</updated>
+    <summary>docs(finance): add Finance module CLAUDE.md and register app in root docs</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): register FinanceApp route, nav entry, and SEO category</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/2d2acf86526c44071301a8df15f98301141ad863"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/2d2acf86526c44071301a8df15f98301141ad863</id>
+    <updated>2026-08-14T00:00:00Z</updated>
+    <summary>feat(finance): register FinanceApp route, nav entry, and SEO category</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): add FinanceApp root component with quick-entry UI</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/00cefd81a2da07a0c3eb9d62c68d9a36b9336449"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/00cefd81a2da07a0c3eb9d62c68d9a36b9336449</id>
+    <updated>2026-08-14T00:00:00Z</updated>
+    <summary>feat(finance): add FinanceApp root component with quick-entry UI</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): add encrypted IndexedDB persistence and file exporter</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/b75d09195c38f1e25fdefce2f5617f3e8a617daf"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/b75d09195c38f1e25fdefce2f5617f3e8a617daf</id>
+    <updated>2026-08-14T00:00:00Z</updated>
+    <summary>feat(finance): add encrypted IndexedDB persistence and file exporter</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): add MOEX ISS price lookup module with tests</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/fe79988e9338ed18947ded76ccb28c50d239eadc"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/fe79988e9338ed18947ded76ccb28c50d239eadc</id>
+    <updated>2026-08-14T00:00:00Z</updated>
+    <summary>feat(finance): add MOEX ISS price lookup module with tests</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): add pure stats/aggregation module with tests</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/84ad972fdbcd72400e5743524a1720b319114a20"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/84ad972fdbcd72400e5743524a1720b319114a20</id>
+    <updated>2026-08-14T00:00:00Z</updated>
+    <summary>feat(finance): add pure stats/aggregation module with tests</summary>
+  </entry>
+  <entry>
+    <title>feat(finance): add vault data model with pure CRUD, selectors, and merge</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/8196d20049768fbca2ed0858609eb1572243afa5"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/8196d20049768fbca2ed0858609eb1572243afa5</id>
+    <updated>2026-08-14T00:00:00Z</updated>
+    <summary>feat(finance): add vault data model with pure CRUD, selectors, and merge</summary>
+  </entry>
+  <entry>
+    <title>feat(design-system): wire the 9th sphere (finance) into the spectrum</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/0cc3e2d4c588e8c38f2bf0c5c5964372e004880a"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/0cc3e2d4c588e8c38f2bf0c5c5964372e004880a</id>
+    <updated>2026-08-14T00:00:00Z</updated>
+    <summary>feat(design-system): wire the 9th sphere (finance) into the spectrum</summary>
+  </entry>
+  <entry>
+    <title>fix(journal): restore Georgia on the ruled-paper textarea, broken by the font redesign</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/46156134a063d1bf24cdd9a6ae6eaea509d9a7e6"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/46156134a063d1bf24cdd9a6ae6eaea509d9a7e6</id>
+    <updated>2026-07-18T00:00:00Z</updated>
+    <summary>fix(journal): restore Georgia on the ruled-paper textarea, broken by the font redesign</summary>
+  </entry>
+  <entry>
+    <title>docs: document all 4 GitHub-flagged dependency advisories, not just the esbuild one</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/afcf70706b21495b36e17b72496e53785389ad7d"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/afcf70706b21495b36e17b72496e53785389ad7d</id>
+    <updated>2026-07-12T00:00:00Z</updated>
+    <summary>docs: document all 4 GitHub-flagged dependency advisories, not just the esbuild one</summary>
+  </entry>
+  <entry>
+    <title>redesign: cool-graphite design system, self-hosted display font, gravitational particles</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/dd00c93c002577ef4d488a6e01a304080fc2b23c"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/dd00c93c002577ef4d488a6e01a304080fc2b23c</id>
+    <updated>2026-07-12T00:00:00Z</updated>
+    <summary>redesign: cool-graphite design system, self-hosted display font, gravitational particles</summary>
+  </entry>
+  <entry>
+    <title>docs: note deferred esbuild GHSA-67mh-4wv8-2f99 advisory in CLAUDE.md</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/51a2c3846c787d5ec40224295c9b0bbc5a14d082"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/51a2c3846c787d5ec40224295c9b0bbc5a14d082</id>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <summary>docs: note deferred esbuild GHSA-67mh-4wv8-2f99 advisory in CLAUDE.md</summary>
+  </entry>
+  <entry>
+    <title>feat: performance, a11y, SEO, and regression guards (12-task plan)</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/888fc8f8407cc86d178ffcf6b945588eaacd1728"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/888fc8f8407cc86d178ffcf6b945588eaacd1728</id>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <summary>feat: performance, a11y, SEO, and regression guards (12-task plan)</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/b3f819f2b98032050650bd463b4ca2aa326e2eae"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/b3f819f2b98032050650bd463b4ca2aa326e2eae</id>
+    <updated>2026-06-30T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/0e023352f9c5018406b4d43b36c09f0ba8b6c76d"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/0e023352f9c5018406b4d43b36c09f0ba8b6c76d</id>
+    <updated>2026-06-30T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/4bc69f2d8bc24cfaab243e81525f75b492a70a10"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/4bc69f2d8bc24cfaab243e81525f75b492a70a10</id>
+    <updated>2026-06-30T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>fix: address code review findings</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/f8fe6b62315b28c3e7b0d754e1c62559e675ebf2"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/f8fe6b62315b28c3e7b0d754e1c62559e675ebf2</id>
+    <updated>2026-06-30T00:00:00Z</updated>
+    <summary>fix: address code review findings</summary>
+  </entry>
+  <entry>
+    <title>docs: document async app roots, reduced-motion, WebGPU lazy-load, and SEO additions</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/810bf9459b431b891f1f7814e3f54f6674d81ac9"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/810bf9459b431b891f1f7814e3f54f6674d81ac9</id>
+    <updated>2026-06-30T00:00:00Z</updated>
+    <summary>docs: document async app roots, reduced-motion, WebGPU lazy-load, and SEO additions</summary>
+  </entry>
+</feed>
