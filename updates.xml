@@ -6,6 +6,13 @@
   <id>https://alterfo.ru/updates.xml</id>
   <updated>2027-01-01T00:00:00Z</updated>
   <entry>
+    <title>seo: use git dates for sitemap lastmod</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/fecda38cc7def2b2f4c69bfbbd508dd34116bb25"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/fecda38cc7def2b2f4c69bfbbd508dd34116bb25</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>seo: use git dates for sitemap lastmod</summary>
+  </entry>
+  <entry>
     <title>blog: expose updates and Atom links on post lists</title>
     <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/d92a515f3d6d2cd60b4fcd83f3966df09418acbe"/>
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/d92a515f3d6d2cd60b4fcd83f3966df09418acbe</id>
@@ -823,12 +830,5 @@
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/dd00c93c002577ef4d488a6e01a304080fc2b23c</id>
     <updated>2026-07-12T00:00:00Z</updated>
     <summary>redesign: cool-graphite design system, self-hosted display font, gravitational particles</summary>
-  </entry>
-  <entry>
-    <title>docs: note deferred esbuild GHSA-67mh-4wv8-2f99 advisory in CLAUDE.md</title>
-    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/51a2c3846c787d5ec40224295c9b0bbc5a14d082"/>
-    <id>https://github.com/alterfo/alterfo.github.io-src/commit/51a2c3846c787d5ec40224295c9b0bbc5a14d082</id>
-    <updated>2026-07-01T00:00:00Z</updated>
-    <summary>docs: note deferred esbuild GHSA-67mh-4wv8-2f99 advisory in CLAUDE.md</summary>
   </entry>
 </feed>
