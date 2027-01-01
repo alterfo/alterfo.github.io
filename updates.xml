@@ -6,6 +6,13 @@
   <id>https://alterfo.ru/updates.xml</id>
   <updated>2027-01-01T00:00:00Z</updated>
   <entry>
+    <title>contact: add feedback form</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/d8267ef4c7ec2d876551ef21c4c29052d6ec5e5e"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/d8267ef4c7ec2d876551ef21c4c29052d6ec5e5e</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>contact: add feedback form</summary>
+  </entry>
+  <entry>
     <title>analytics: add daily counter report script</title>
     <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/ae07218e3799e542923101c4fa1090c9a22ae139"/>
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/ae07218e3799e542923101c4fa1090c9a22ae139</id>
@@ -821,13 +828,6 @@
     <title>fix: address code review findings</title>
     <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/4bc69f2d8bc24cfaab243e81525f75b492a70a10"/>
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/4bc69f2d8bc24cfaab243e81525f75b492a70a10</id>
-    <updated>2026-06-30T00:00:00Z</updated>
-    <summary>fix: address code review findings</summary>
-  </entry>
-  <entry>
-    <title>fix: address code review findings</title>
-    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/f8fe6b62315b28c3e7b0d754e1c62559e675ebf2"/>
-    <id>https://github.com/alterfo/alterfo.github.io-src/commit/f8fe6b62315b28c3e7b0d754e1c62559e675ebf2</id>
     <updated>2026-06-30T00:00:00Z</updated>
     <summary>fix: address code review findings</summary>
   </entry>
