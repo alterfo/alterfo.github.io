@@ -6,6 +6,13 @@
   <id>https://alterfo.ru/updates.xml</id>
   <updated>2027-01-01T00:00:00Z</updated>
   <entry>
+    <title>blog: expose updates and Atom links on post lists</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/d92a515f3d6d2cd60b4fcd83f3966df09418acbe"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/d92a515f3d6d2cd60b4fcd83f3966df09418acbe</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>blog: expose updates and Atom links on post lists</summary>
+  </entry>
+  <entry>
     <title>analytics: include feedback funnel events in report</title>
     <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/16f4ca20705773e1eccefa9730757b227c2fcd08"/>
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/16f4ca20705773e1eccefa9730757b227c2fcd08</id>
@@ -823,12 +830,5 @@
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/51a2c3846c787d5ec40224295c9b0bbc5a14d082</id>
     <updated>2026-07-01T00:00:00Z</updated>
     <summary>docs: note deferred esbuild GHSA-67mh-4wv8-2f99 advisory in CLAUDE.md</summary>
-  </entry>
-  <entry>
-    <title>feat: performance, a11y, SEO, and regression guards (12-task plan)</title>
-    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/888fc8f8407cc86d178ffcf6b945588eaacd1728"/>
-    <id>https://github.com/alterfo/alterfo.github.io-src/commit/888fc8f8407cc86d178ffcf6b945588eaacd1728</id>
-    <updated>2026-07-01T00:00:00Z</updated>
-    <summary>feat: performance, a11y, SEO, and regression guards (12-task plan)</summary>
   </entry>
 </feed>
