@@ -6,6 +6,13 @@
   <id>https://alterfo.ru/updates.xml</id>
   <updated>2027-01-01T00:00:00Z</updated>
   <entry>
+    <title>analytics: skip counter in automated browsers</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/72a307af2a60bf5d0feb3ff4f9b22fca3e767f67"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/72a307af2a60bf5d0feb3ff4f9b22fca3e767f67</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>analytics: skip counter in automated browsers</summary>
+  </entry>
+  <entry>
     <title>seo: use git dates for sitemap lastmod</title>
     <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/fecda38cc7def2b2f4c69bfbbd508dd34116bb25"/>
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/fecda38cc7def2b2f4c69bfbbd508dd34116bb25</id>
@@ -823,12 +830,5 @@
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/afcf70706b21495b36e17b72496e53785389ad7d</id>
     <updated>2026-07-12T00:00:00Z</updated>
     <summary>docs: document all 4 GitHub-flagged dependency advisories, not just the esbuild one</summary>
-  </entry>
-  <entry>
-    <title>redesign: cool-graphite design system, self-hosted display font, gravitational particles</title>
-    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/dd00c93c002577ef4d488a6e01a304080fc2b23c"/>
-    <id>https://github.com/alterfo/alterfo.github.io-src/commit/dd00c93c002577ef4d488a6e01a304080fc2b23c</id>
-    <updated>2026-07-12T00:00:00Z</updated>
-    <summary>redesign: cool-graphite design system, self-hosted display font, gravitational particles</summary>
   </entry>
 </feed>
