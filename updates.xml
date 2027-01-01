@@ -6,6 +6,13 @@
   <id>https://alterfo.ru/updates.xml</id>
   <updated>2027-01-01T00:00:00Z</updated>
   <entry>
+    <title>growth: add OpenPose search landing and today traffic fields</title>
+    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/5750a761855f680498f57d74fc667c3e89e60fa2"/>
+    <id>https://github.com/alterfo/alterfo.github.io-src/commit/5750a761855f680498f57d74fc667c3e89e60fa2</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>growth: add OpenPose search landing and today traffic fields</summary>
+  </entry>
+  <entry>
     <title>contact: add feedback form</title>
     <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/d8267ef4c7ec2d876551ef21c4c29052d6ec5e5e"/>
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/d8267ef4c7ec2d876551ef21c4c29052d6ec5e5e</id>
@@ -821,13 +828,6 @@
     <title>fix: address code review findings</title>
     <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/0e023352f9c5018406b4d43b36c09f0ba8b6c76d"/>
     <id>https://github.com/alterfo/alterfo.github.io-src/commit/0e023352f9c5018406b4d43b36c09f0ba8b6c76d</id>
-    <updated>2026-06-30T00:00:00Z</updated>
-    <summary>fix: address code review findings</summary>
-  </entry>
-  <entry>
-    <title>fix: address code review findings</title>
-    <link rel="alternate" href="https://github.com/alterfo/alterfo.github.io-src/commit/4bc69f2d8bc24cfaab243e81525f75b492a70a10"/>
-    <id>https://github.com/alterfo/alterfo.github.io-src/commit/4bc69f2d8bc24cfaab243e81525f75b492a70a10</id>
     <updated>2026-06-30T00:00:00Z</updated>
     <summary>fix: address code review findings</summary>
   </entry>
